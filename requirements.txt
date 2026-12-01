@@ -1,0 +1,4 @@
+leafscan
+Pillow
+huggingface_hub
+llama-cpp-python

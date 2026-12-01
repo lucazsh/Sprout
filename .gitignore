@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.pyc
+Resources/SproutNano.gguf
+Resources/leafscan-convnext-tiny/
+Output/sprout.log
+Output/crash.log
+Output/settings.json

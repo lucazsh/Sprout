@@ -1,0 +1,6 @@
+Plant: {plant}
+Status: {status}
+Watered: {watered}
+Temperature: {temperature}°C, {temperature_check}
+Humidity: {humidity}%, {humidity_check}
+Light: {light}%, {light_check}
